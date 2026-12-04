@@ -23,48 +23,68 @@ The demo video shows page interactions, animations, and mobile responsiveness.
 ---
 
 ## 📝 Project Description
-Based on the provided Figma design, I created a full HTML/CSS/JS template and then integrated it into CMS WordPress by developing a custom theme.
+Based on a full Figma design, I created a complete HTML/CSS/JS template and then integrated it into WordPress by developing a custom theme.
 
-The website meets **digital accessibility standards**, including:
-- ADA compliance  
-- WCAG 2.1 & WCAG 2.2 conformance  
+The client is an ABA therapy provider, and **ADA compliance with WCAG 2.1 and 2.2 conformance was a mandatory requirement**. I built the site accessible from scratch: the structure, layout and interactions were planned around the accessibility guidelines from the start.
 
-This was a mandatory requirement from the client, and the site structure, layout, and interactions were adapted to meet accessibility guidelines.
+**Accessibility in the build**
+- Ordered heading hierarchy (one H1, then logical H2/H3)
+- Semantic page landmarks: header, navigation, main, footer
+- Labelled interactive elements: menu button, forms, background videos and mailto links
+- Alt text on images
+- Accessible interactions and animations
+
+**Content management and forms**
+- Editable content sections powered by **Advanced Custom Fields (ACF)**
+- **Contact Form 7** for enquiries and job applications
 
 Additional work included:
-- configuration of security protections  
-- assisting the client in choosing a hosting provider  
-- filling the website with content  
-- preparing the site for long-term maintenance and updates  
+- advising the client on choosing a hosting provider
+- filling the website with content
+- basic SEO setup
+- preparing the site for long-term maintenance and updates
 
 The full project took approximately **two weeks**.
 
 ---
 
 ## 🛠️ Technologies Used
-- WordPress  
-- Custom Theme Development  
-- ACF Pro  
-- Contact Form 7  
-- HTML5  
-- CSS3 / SASS  
-- JavaScript  
-- PHP  
-- Accessibility Standards (ADA, WCAG 2.1 & 2.2)  
-- Figma → WordPress Integration  
+**Platform and theme**
+- WordPress
+- Custom Theme Development
+- Figma → WordPress Integration
+
+**Content and forms**
+- Advanced Custom Fields (ACF)
+- Contact Form 7
+
+**Front-end and back-end**
+- HTML5
+- CSS3 / SASS
+- JavaScript
+- PHP
+
+**Standards**
+- Accessibility Standards (ADA, WCAG 2.1 & 2.2)
 
 ---
 
 ## ⭐ Key Features
-- ADA-compliant structure and interactions  
-- WCAG 2.1 & 2.2 accessibility improvements  
-- Fully responsive layout  
-- Custom WordPress theme  
-- ACF-powered dynamic content sections  
-- Security configuration  
-- Contact Form 7 integration  
-- Performance and accessibility optimizations  
-- Content population and basic SEO setup  
+**Accessibility**
+- ADA-compliant structure and interactions
+- WCAG 2.1 & 2.2 requirements built in from the start
+- Ordered headings, landmarks, labelled controls and alt text
+
+**Theme and content**
+- Custom WordPress theme built from a Figma design
+- ACF-powered dynamic content sections
+- Fully responsive layout
+- Contact Form 7 integration
+
+**Delivery**
+- Performance and accessibility optimizations
+- Content population and basic SEO setup
+- Hosting provider selection advice
 
 ---
 
